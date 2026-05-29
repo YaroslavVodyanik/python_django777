@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}{{ shop_name|title }}{% endblock %}
+
+{% block content %}
+    <h1>{{ shop_name|title }}</h1>
+
+    <p>Available pages: {{ pages|length }}</p>
+    <p>Generated at {{ now|date:"Y-m-d H:i" }}</p>
+
+    {% if pages %}
+        <ul>
+            {% for page in pages %}
+                <li>
+                    <a href="{% url page.url_name %}">{{ page.title|title }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No pages yet.</p>
+    {% endif %}
+{% endblock %}
