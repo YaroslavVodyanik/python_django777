@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Shop{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{% url 'shopapp:index' %}">Shop</a>
+            <a href="{% url 'shopapp:products_list' %}">Products</a>
+            <a href="{% url 'shopapp:orders_list' %}">Orders</a>
+            <a href="{% url 'shopapp:upload_file' %}">Upload</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
