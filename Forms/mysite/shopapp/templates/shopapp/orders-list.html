@@ -6,6 +6,9 @@
 
 {% block body %}
   <h1>Orders:</h1>
+  <p>
+    <a href="{% url 'shopapp:order_create' %}">Create a new order</a>
+  </p>
   {% if orders %}
     <div>
       {% for order in orders %}

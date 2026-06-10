@@ -6,6 +6,9 @@
 
 {% block body %}
   <h1>Products:</h1>
+  <p>
+    <a href="{% url 'shopapp:product_create' %}">Create a new product</a>
+  </p>
   {% if products %}
     <div>
     {% for product in products %}
