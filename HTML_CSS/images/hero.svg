@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+  <title id="title">Иллюстрация рабочего места</title>
+  <desc id="desc">Ноутбук, карточки интерфейса и декоративные элементы.</desc>
+  <rect width="720" height="560" fill="none"/>
+  <circle cx="520" cy="178" r="112" fill="#d7e8ff"/>
+  <circle cx="236" cy="414" r="76" fill="#c6dcff"/>
+  <rect x="142" y="146" width="420" height="270" rx="24" fill="#ffffff" stroke="#1b3764" stroke-width="8"/>
+  <rect x="174" y="186" width="356" height="42" rx="10" fill="#0d6efd"/>
+  <rect x="174" y="256" width="156" height="22" rx="11" fill="#8bbcff"/>
+  <rect x="174" y="304" width="260" height="22" rx="11" fill="#d8e7ff"/>
+  <rect x="174" y="352" width="220" height="22" rx="11" fill="#d8e7ff"/>
+  <rect x="446" y="256" width="84" height="118" rx="16" fill="#ffcf70"/>
+  <path d="M96 438h512l-40 62H136z" fill="#1b3764"/>
+  <path d="M222 438h260l-16 28H238z" fill="#31598f"/>
+  <circle cx="106" cy="130" r="26" fill="#ffcf70"/>
+  <circle cx="620" cy="344" r="34" fill="#0d6efd"/>
+</svg>

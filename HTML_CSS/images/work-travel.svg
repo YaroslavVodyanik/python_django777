@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="title">
+  <title id="title">Туристический сайт</title>
+  <rect width="360" height="250" fill="#d9ecff"/>
+  <circle cx="292" cy="56" r="32" fill="#ffcf70"/>
+  <path d="M0 164l92-78 78 58 70-76 120 110v72H0z" fill="#0d6efd"/>
+  <path d="M0 196l76-48 80 36 74-44 130 64v46H0z" fill="#1b3764"/>
+  <rect x="28" y="28" width="150" height="18" rx="9" fill="#ffffff"/>
+  <rect x="28" y="58" width="104" height="12" rx="6" fill="#ffffff" opacity=".8"/>
+</svg>
