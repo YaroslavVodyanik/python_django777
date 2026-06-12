@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="title">
+  <title id="title">Интернет-магазин</title>
+  <rect width="360" height="250" fill="#ffffff"/>
+  <rect width="360" height="58" fill="#0d6efd"/>
+  <rect x="26" y="86" width="88" height="118" rx="8" fill="#e8f1ff"/>
+  <rect x="136" y="86" width="88" height="118" rx="8" fill="#e8f1ff"/>
+  <rect x="246" y="86" width="88" height="118" rx="8" fill="#e8f1ff"/>
+  <rect x="44" y="110" width="52" height="44" rx="8" fill="#ffcf70"/>
+  <rect x="154" y="110" width="52" height="44" rx="8" fill="#66d19e"/>
+  <rect x="264" y="110" width="52" height="44" rx="8" fill="#8bbcff"/>
+  <rect x="44" y="174" width="52" height="10" rx="5" fill="#1b3764"/>
+  <rect x="154" y="174" width="52" height="10" rx="5" fill="#1b3764"/>
+  <rect x="264" y="174" width="52" height="10" rx="5" fill="#1b3764"/>
+</svg>

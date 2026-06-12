@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дмитрий Алексеев</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <nav class="header-menu">
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#price">Стоимость</a>
+            </nav>
+            <div class="header-contacts">
+                <a class="phone" href="tel:+74999955577">+7 (499) 995-55-77</a>
+                <button class="small-button open-popup" type="button">Заказать звонок</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1>Дмитрий Алексеев</h1>
+                    <p>Frontend-разработчик и веб-верстальщик</p>
+                    <button class="main-button open-popup" type="button">Узнать больше</button>
+                </div>
+                <img class="hero-image" src="images/man.png" alt="Дмитрий Алексеев">
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Что я делаю</h2>
+                <div class="services-list">
+                    <article class="service-item">
+                        <img src="images/icon-1.png" alt="Иконка лендинга">
+                        <p>Верстаю лендинг-страницы и сайты любой сложности</p>
+                    </article>
+                    <article class="service-item">
+                        <img src="images/icon-2.png" alt="Иконка адаптивной верстки">
+                        <p>Адаптивная вёрстка под все браузеры и устройства</p>
+                    </article>
+                    <article class="service-item">
+                        <img src="images/icon-3.png" alt="Иконка frontend-разработки">
+                        <p>Frontend-разработка и программирование</p>
+                    </article>
+                    <article class="service-item">
+                        <img src="images/icon-4.png" alt="Иконка исправления ошибок">
+                        <p>Исправление и доработка существующей вёрстки</p>
+                    </article>
+                </div>
+                <button class="outline-button open-popup" type="button">Узнать стоимость</button>
+            </div>
+        </section>
+
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <h2>Примеры работ</h2>
+                <div class="portfolio-list">
+                    <article class="portfolio-item">
+                        <img src="images/work-1.png" alt="Сайт психолога">
+                        <p>Сайт психолога Берни Антоновой</p>
+                    </article>
+                    <article class="portfolio-item">
+                        <img src="images/work-2.png" alt="Сайт магазина детской одежды">
+                        <p>Сайт магазина детской одежды</p>
+                    </article>
+                    <article class="portfolio-item">
+                        <img src="images/work-3.png" alt="Сайт магазина рыбаков">
+                        <p>Сайт магазина «Рыбаков»</p>
+                    </article>
+                </div>
+                <button class="outline-button open-popup" type="button">Заказать проект</button>
+            </div>
+        </section>
+
+        <section class="price" id="price">
+            <div class="container">
+                <h2>Адаптивная вёрстка под все устройства и браузеры<br>от 1000 ₽ всего за 4 часа.*</h2>
+                <p>* Срок и стоимость могут отличаться от заявленных и рассчитываются индивидуально, в зависимости от сложности задач.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-menu">
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#price">Стоимость</a>
+            </div>
+            <div class="footer-contacts">
+                <a href="mailto:dmitry@alekseev.com">dmitry@alekseev.com</a>
+                <a href="tel:+74999957755">+7 (499) 995 77 55</a>
+            </div>
+            <div class="footer-social">
+                <button class="small-button open-popup" type="button">Заказать звонок</button>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></a>
+                    <a href="#" aria-label="VK"><img src="images/vk.png" alt=""></a>
+                    <a href="#" aria-label="YouTube"><img src="images/you.png" alt=""></a>
+                    <a href="#" aria-label="Telegram"><img src="images/telegram.png" alt=""></a>
+                    <a href="#" aria-label="Instagram"><img src="images/inst.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="popup-container">
+        <form class="popup" action="#" method="post">
+            <h2>Оставьте заявку</h2>
+            <input type="text" name="name" placeholder="Введите ваше имя">
+            <input type="email" name="email" placeholder="Введите ваш Email">
+            <button class="main-button submit-button" type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

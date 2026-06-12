@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="title">
+  <title id="title">Образовательный сайт</title>
+  <rect width="360" height="250" fill="#f8fbff"/>
+  <rect x="44" y="42" width="272" height="166" rx="16" fill="#ffffff" stroke="#1b3764" stroke-width="6"/>
+  <rect x="68" y="70" width="118" height="16" rx="8" fill="#0d6efd"/>
+  <rect x="68" y="106" width="224" height="12" rx="6" fill="#d8e7ff"/>
+  <rect x="68" y="134" width="180" height="12" rx="6" fill="#d8e7ff"/>
+  <rect x="68" y="164" width="80" height="24" rx="12" fill="#ffcf70"/>
+  <circle cx="262" cy="76" r="24" fill="#66d19e"/>
+</svg>
