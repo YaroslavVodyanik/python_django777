@@ -11,10 +11,13 @@
     <div>Price: {{ product.price }}</div>
     <div>Discount: {{ product.discount }}</div>
     <div>Archived: {{ product.archived }}</div>
+    <div>Created by: {% firstof product.created_by.username 'unknown' %}</div>
   </div>
-  <div>
-    <a href="{% url 'shopapp:product_update' pk=product.pk %}">Update product</a>
-  </div>
+  {% if user.is_superuser or perms.shopapp.change_product and product.created_by_id == user.id %}
+    <div>
+      <a href="{% url 'shopapp:product_update' pk=product.pk %}">Update product</a>
+    </div>
+  {% endif %}
   <div>
     <a href="{% url 'shopapp:product_delete' pk=product.pk %}">Archive product</a>
   </div>
