@@ -31,7 +31,7 @@ class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
         OrderInline,
     ]
     # list_display = "pk", "name", "description", "price", "discount"
-    list_display = "pk", "name", "description_short", "price", "discount", "archived"
+    list_display = "pk", "name", "description_short", "price", "discount", "archived", "created_by"
     list_display_links = "pk", "name"
     ordering = "-name", "pk"
     search_fields = "name", "description"
@@ -44,7 +44,7 @@ class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
             "classes": ("wide", "collapse"),
         }),
         ("Extra options", {
-            "fields": ("archived",),
+            "fields": ("archived", "created_by"),
             "classes": ("collapse",),
             "description": "Extra options. Field 'archived' is for soft delete",
         })
