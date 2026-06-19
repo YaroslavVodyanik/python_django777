@@ -1,0 +1,26 @@
+[
+  {
+    "model": "shopapp.product",
+    "pk": 201,
+    "fields": {
+      "name": "Fixture product 1",
+      "description": "Product from fixture",
+      "price": "100.00",
+      "discount": 0,
+      "created_at": "2026-06-19T00:00:00Z",
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 202,
+    "fields": {
+      "name": "Fixture product 2",
+      "description": "Another product from fixture",
+      "price": "200.00",
+      "discount": 5,
+      "created_at": "2026-06-19T00:00:00Z",
+      "archived": false
+    }
+  }
+]
