@@ -1,17 +1,54 @@
 from django.contrib.auth.decorators import login_required, permission_required, user_passes_test
+from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.models import User
 from django.contrib.auth.views import LogoutView
-from django.http import HttpRequest, HttpResponse, JsonResponse
+from django.http import HttpRequest, HttpResponse, JsonResponse, HttpResponseForbidden
 from django.contrib.auth import authenticate, login
 from django.urls import reverse_lazy
 from django.views import View
-from django.views.generic import TemplateView, CreateView
+from django.views.generic import TemplateView, CreateView, ListView, DetailView, UpdateView
 
+from .forms import ProfileForm
 from .models import Profile
 
 
-class AboutMeView(TemplateView):
+class AboutMeView(LoginRequiredMixin, DetailView):
+    model = Profile
     template_name = "myauth/about-me.html"
+    context_object_name = "profile"
+
+    def get_object(self, queryset=None):
+        profile, _ = Profile.objects.get_or_create(user=self.request.user)
+        return profile
+
+
+class UserListView(ListView):
+    model = User
+    template_name = "myauth/user-list.html"
+    context_object_name = "users"
+    queryset = User.objects.select_related("profile").order_by("username")
+
+
+class UserDetailView(DetailView):
+    model = User
+    template_name = "myauth/user-detail.html"
+    context_object_name = "profile_user"
+
+
+class ProfileUpdateView(LoginRequiredMixin, UpdateView):
+    model = Profile
+    form_class = ProfileForm
+    template_name = "myauth/profile-update.html"
+
+    def dispatch(self, request, *args, **kwargs):
+        self.object = self.get_object()
+        if not (request.user.is_staff or request.user == self.object.user):
+            return HttpResponseForbidden("You cannot edit this profile.")
+        return super().dispatch(request, *args, **kwargs)
+
+    def get_success_url(self):
+        return reverse_lazy("myauth:user-detail", kwargs={"pk": self.object.user.pk})
 
 
 class RegisterView(CreateView):

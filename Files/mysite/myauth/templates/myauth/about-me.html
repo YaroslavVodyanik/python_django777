@@ -13,7 +13,13 @@
     <p>First name: {{ user.first_name }}</p>
     <p>Last name: {{ user.last_name }}</p>
     <p>Email: {{ user.email }}</p>
-    <p>Bio: {{ user.profile.bio }}</p>
+    <p>Bio: {{ profile.bio }}</p>
+    {% if profile.avatar %}
+      <img src="{{ profile.avatar.url }}" alt="Avatar of {{ user.username }}" width="250">
+    {% else %}
+      <p>No avatar uploaded.</p>
+    {% endif %}
+    <p><a href="{% url 'myauth:profile-update' profile.pk %}">Update profile and avatar</a></p>
   {% else %}
     <h2>User is anonymous</h2>
   {% endif %}
