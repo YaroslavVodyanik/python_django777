@@ -1,0 +1,24 @@
+{% extends 'myauth/base.html' %}
+
+{% block title %}{{ profile_user.username }}{% endblock %}
+
+{% block body %}
+  <h1>{{ profile_user.username }}</h1>
+  <p>First name: {{ profile_user.first_name }}</p>
+  <p>Last name: {{ profile_user.last_name }}</p>
+  <p>Email: {{ profile_user.email }}</p>
+  {% if profile_user.profile %}
+    <p>Bio: {{ profile_user.profile.bio }}</p>
+    <p>Agreement accepted: {{ profile_user.profile.agreement_accepted|yesno:"yes,no" }}</p>
+    {% if profile_user.profile.avatar %}
+      <img src="{{ profile_user.profile.avatar.url }}" alt="Avatar of {{ profile_user.username }}" width="250">
+    {% else %}
+      <p>No avatar uploaded.</p>
+    {% endif %}
+    {% if request.user.is_staff or request.user == profile_user %}
+      <p><a href="{% url 'myauth:profile-update' profile_user.profile.pk %}">Update profile</a></p>
+    {% endif %}
+  {% else %}
+    <p>This user has no profile.</p>
+  {% endif %}
+{% endblock %}
