@@ -1,0 +1,12 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <p>Required columns: user_id, delivery_address, promocode, product_ids. Separate product IDs with semicolons.</p>
+    <div class="submit-row">
+      <input type="submit" value="Import CSV" class="default">
+    </div>
+  </form>
+{% endblock %}

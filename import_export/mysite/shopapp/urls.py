@@ -12,6 +12,7 @@ from .views import (
     ProductDeleteView,
     ProductsDataExportView,
     ProductViewSet,
+    LatestProductsFeed,
 )
 
 app_name = "shopapp"
@@ -23,6 +24,7 @@ urlpatterns = [
     path("", ShopIndexView.as_view(), name="index"),
     path("api/", include(routers.urls)),
     path("products/", ProductsListView.as_view(), name="products_list"),
+    path("products/latest/feed/", LatestProductsFeed(), name="latest-products-feed"),
     path("products/export/", ProductsDataExportView.as_view(), name="products-export"),
     path("products/create/", ProductCreateView.as_view(), name="product_create"),
     path("products/<int:pk>/", ProductDetailsView.as_view(), name="product_details"),
